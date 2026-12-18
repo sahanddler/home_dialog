@@ -1,9 +1,9 @@
 {
-  "enabled": false,
-  "title": "ئەپدەیتی نوێ بۆ ئەندرۆید",
-  "message": "ئێستا ئەپدەیتی نوێ بەردەستە کێشەی نەکردنەوەی کتێبەکان لە هەندێک مۆبایل چارەسەر کراوە",
-  "buttonText": "ئەپدەیت کردن",
-  "link": "https://play.google.com/store/apps/details?id=com.my.xwenar1",
+  "enabled": true,
+  "title": "لابردنی ڕێکلامەکان",
+  "message": "بۆ لابردنی ڕێکلامەکانی نێو ئەپەکە بۆ هەمیشە نامە بۆ ئەم تێلیگرامە بنێرن",
+  "buttonText": "نامە ناردن",
+  "link": "https://t.me/sahand_dler",
   "buttonText1": "",
   "link1": "https://play.google.com/store/apps/details?id=com.balancekrd",
   "minHoursBetween": 24
