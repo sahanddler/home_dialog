@@ -1,10 +1,10 @@
 {
   "enabled": true,
-  "title": "لابردنی ڕێکلامەکان",
-  "message": "بۆ لابردنی ڕێکلامەکانی نێو ئەپەکە بۆ هەمیشە نامە بۆ ئەم تێلیگرامە بنێرن",
-  "buttonText": "نامە ناردن",
-  "link": "https://t.me/sahand_dler",
+  "title": "ئەپدەیتی نوێ",
+  "message": "ئەپدەیتی نوێی خوێنەر ئێستا بەردەستە لە پلەی ستۆر بۆ سیستەمی ئەندرۆید بە کۆمەڵێک گۆڕانکاری و تایبەتمەندی ناوازە",
+  "buttonText": "ئەپدەیتکردن",
+  "link": "https://play.google.com/store/apps/details?id=com.my.xwenar1",
   "buttonText1": "",
-  "link1": "https://play.google.com/store/apps/details?id=com.balancekrd",
-  "minHoursBetween": 24
+  "link1": "",
+  "minHoursBetween": 72
 }
